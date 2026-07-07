@@ -1,0 +1,335 @@
+{
+  "brand": {
+    "name": "Cynophel",
+    "tagline": "Tanzania's travel platform"
+  },
+  "nav": {
+    "groups": {
+      "experiences": "Tours & Experiences",
+      "transport": "Transport",
+      "stays": "Stays",
+      "explore": "More to Explore"
+    },
+    "tours": "City tours",
+    "safaris": "Safaris",
+    "events": "Events & culture",
+    "flights": "Flights",
+    "bnb": "B&Bs & guesthouses",
+    "hotels": "Hotels",
+    "packages": "Holiday packages",
+    "popularPicks": "Popular picks",
+    "restaurants": "Restaurants",
+    "navigate": "Navigate Tanzania",
+    "cynocash": "Cynocash rewards",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "signOut": "Sign out",
+    "account": "My account"
+  },
+  "home": {
+    "heroTitle": "Tanzania feels closer when everything is in one calm place",
+    "heroSubtitle": "Discover tours, safaris, stays, and transport without the stress. Browse at your pace — we'll handle the rest when you're ready to book.",
+    "ctaExplore": "Start exploring",
+    "ctaStays": "Find a stay",
+    "categoriesTitle": "Plan your trip in three simple steps",
+    "categoriesSubtitle": "Experiences, transport, and stays — grouped the way travellers actually think.",
+    "featuredEvents": "Happening soon",
+    "featuredEventsSubtitle": "Festivals, concerts, and culture across Tanzania.",
+    "pill1": "Easy to browse",
+    "pill2": "English & Kiswahili",
+    "pill3": "Travelers & hosts welcome"
+  },
+  "hubs": {
+    "experiences": {
+      "title": "Tours & Experiences",
+      "subtitle": "City walks, wildlife safaris, and live events — curated for curious travellers."
+    },
+    "transport": {
+      "title": "Transport",
+      "subtitle": "Flights and connections across Tanzania and beyond.",
+      "routesTitle": "Popular routes",
+      "routesSubtitle": "Routes we're preparing for live search and booking."
+    },
+    "stays": {
+      "title": "Stays",
+      "subtitle": "Restful B&Bs, guesthouses, and hotels from coast to bush.",
+      "featuredTitle": "Handpicked stays",
+      "featuredSubtitle": "Comfortable properties across Mafia, Lindi, Nyamba, and Dar.",
+      "hotelsSubtitle": "Partner hotels across Tanzania.",
+      "hotelsComing": "Hotels launching soon",
+      "hotelsComingBody": "We're onboarding hotel partners now. Browse our B&Bs and guesthouses while we expand."
+    },
+    "explore": {
+      "title": "More to Explore",
+      "subtitle": "Packages, hidden gems, and trip ideas you might not have considered.",
+      "teaserTitle": "Curated packages & hidden gems",
+      "teaserBody": "Honeymoon escapes, family safaris, corporate retreats — plus events and safaris worth a second look.",
+      "cta": "See what's waiting",
+      "discoverTitle": "Wander a little further",
+      "discoverSubtitle": "Side doors into Tanzania's culture and wildlife.",
+      "addonsTitle": "Add-ons & essentials",
+      "addonsSubtitle": "Food, connectivity, navigation guides, and rewards."
+    }
+  },
+  "addons": {
+    "popularPicks": { "short": "What travellers book most" },
+    "restaurants": { "short": "Lunch reservations & ordering" },
+    "navigate": { "short": "Arrival, eSIM, and getting around" },
+    "cynocash": { "short": "Earn rewards on every trip" }
+  },
+  "search": {
+    "label": "Search Cynophel",
+    "placeholder": "Search eSIM, restaurants, safaris, Cynocash…"
+  },
+  "guide": {
+    "toc": "On this page",
+    "readingProgress": "Reading progress",
+    "esim": {
+      "title": "eSIM for Tanzania",
+      "subtitle": "Stay connected from the moment you land — rules, devices, and Cynophel's guidance.",
+      "docTitle": "Tanzania eSIM guide",
+      "docSubtitle": "Review activation rules, device compatibility, and regional exclusions before you travel.",
+      "applyCta": "Ready to apply through Cynophel?",
+      "applyNote": "In-app eSIM purchase and guided activation will connect here in a later release. Create your account to be notified.",
+      "createAccount": "Create traveller account"
+    },
+    "navigate": {
+      "title": "Navigate Tanzania",
+      "subtitle": "From airport arrival to island hops — practical guidance for your first days.",
+      "intro": "We start with communication (eSIM), then how to move between cities and neighbourhoods. Each guide includes a table of contents and feedback so we can improve it.",
+      "cards": {
+        "esim": {
+          "title": "eSIM & communication",
+          "body": "Device rules, TCRA registration, and how Cynophel helps you connect."
+        },
+        "arrival": {
+          "title": "Flights & arrival",
+          "body": "Routes into Tanzania and what to expect at the airport."
+        },
+        "local": {
+          "title": "Getting around locally",
+          "body": "Taxis, ride apps, buses, and intercity travel tips."
+        }
+      }
+    },
+    "gettingAround": {
+      "heroTitle": "Getting around Tanzania",
+      "heroSubtitle": "Practical movement between airports, cities, and regions.",
+      "docTitle": "Local transport guide",
+      "docSubtitle": "How trips typically work for visitors — plan with realistic timing and costs.",
+      "airport": {
+        "title": "Airport arrival",
+        "body": "Julius Nyerere (Dar), Kilimanjaro (Arusha), and Abeid Amani Karume (Zanzibar) are the main international gateways. Allow time for immigration and baggage.",
+        "tips": [
+          "Use official taxi desks or pre-booked transfers for first-night safety.",
+          "Keep small cash for porters and SIM registration if needed.",
+          "Save your hotel address offline before leaving the terminal."
+        ]
+      },
+      "city": {
+        "title": "Within cities",
+        "body": "Dar es Salaam and Stone Town are best navigated with a mix of ride-hailing apps, registered taxis, and walking in central areas.",
+        "tips": [
+          "Agree taxi prices before departure or use in-app ride services.",
+          "Avoid walking alone at night in unfamiliar neighbourhoods.",
+          "Msasani, Masaki, and Stone Town are walkable in daylight."
+        ]
+      },
+      "intercity": {
+        "title": "Between regions",
+        "body": "Safari circuits often use road transfers or domestic flights. Coastal routes may use ferries or short flights.",
+        "tips": [
+          "Book Serengeti and northern circuit transfers through verified operators.",
+          "Dar–Zanzibar: 30-minute flights or ferry (plan for sea conditions).",
+          "Build buffer days around Kilimanjaro climbs and long drives."
+        ]
+      },
+      "safety": {
+        "title": "Communication & safety",
+        "body": "A working local number helps with guides, restaurants, and emergency contacts. Start with eSIM setup on arrival.",
+        "tips": [
+          "Share itinerary with someone at home.",
+          "Store embassy and local emergency numbers offline.",
+          "Use Cynophel guides to confirm device compatibility before travel."
+        ]
+      }
+    }
+  },
+  "restaurants": {
+    "title": "Restaurants",
+    "subtitle": "Discover local favourites, reserve lunch tables, and order food online — all from Cynophel.",
+    "phaseNote": "Reservations and online ordering activate in the next release. Browse curated restaurants and save your favourites today.",
+    "reserve": "Reserve lunch",
+    "orderOnline": "Order online",
+    "hostNote": "Restaurant partners can list with Cynophel —"
+  },
+  "popularPicks": {
+    "title": "Popular picks",
+    "subtitle": "The combinations travellers choose again and again — tried, trusted, and easy to plan."
+  },
+  "cynocash": {
+    "title": "Cynocash",
+    "subtitle": "Earn rewards when you complete trips — save on future Cynophel bookings.",
+    "docTitle": "How Cynocash works",
+    "docSubtitle": "Cynophel's loyalty programme for travellers who explore, book, and share feedback.",
+    "ctaTitle": "Start earning on your next trip",
+    "ctaBody": "Complete bookings and leave reviews to grow your balance.",
+    "ctaButton": "Explore experiences",
+    "earnList": [
+      "Book and complete an activity — earn a percentage back in Cynocash after your trip.",
+      "Book flights, restaurants, or stays — eligible activities earn once completed.",
+      "Leave an online review — earn up to 50 Cynocash for sharing your experience."
+    ],
+    "sections": {
+      "what": {
+        "title": "What is Cynocash?",
+        "body": "Cynocash is Cynophel's way to reward travellers. Earn points when you complete bookings, earn extra when you review, and apply balances at checkout once you reach 10 Cynocash. Conversion: 100 Cynocash = 1 USD (value may vary with exchange rates — see Terms & Conditions)."
+      },
+      "earn": {
+        "title": "How to earn",
+        "body": "Most completed bookings return a percentage of the purchase price in Cynocash. Reviews and repeat travel unlock bonus points."
+      },
+      "use": {
+        "title": "How to use",
+        "body": "With at least 10 Cynocash, apply your balance instantly at checkout on Cynophel Travel bookings — flights, restaurants, stays, tours, and more as they go live."
+      },
+      "rate": {
+        "title": "Conversion rate",
+        "body": "100 Cynocash equals 1 United States Dollar at time of use. Rates may adjust with currency markets. Full terms will be published before checkout rewards launch."
+      }
+    }
+  },
+  "feedback": {
+    "title": "Was this helpful?",
+    "subtitle": "Your feedback helps us improve guides for every traveller.",
+    "yes": "Yes, helpful",
+    "no": "Not really",
+    "thanksYes": "Thank you — glad this helped!",
+    "thanksNo": "Thanks — we'll work on making this clearer.",
+    "anonymous": "Responses are anonymous"
+  },
+  "features": {
+    "events": {
+      "title": "Live events feed",
+      "description": "Festivals, concerts, and conferences — curated for tourists."
+    },
+    "tours": {
+      "title": "City tours & day trips",
+      "description": "From Old Boma walks to multi-day regional itineraries."
+    },
+    "safaris": {
+      "title": "Safari experiences",
+      "description": "Serengeti, Kilimanjaro, Lake Manyara, and Mafia hippo safaris."
+    },
+    "bnb": {
+      "title": "B&B stays",
+      "description": "Comfortable properties in Mafia, Nyamba, Lindi, and Dar."
+    },
+    "packages": {
+      "title": "Holiday packages",
+      "description": "Honeymoon, family, corporate, and custom packages."
+    },
+    "flights": {
+      "title": "Flight routes",
+      "description": "Popular routes into and within Tanzania."
+    }
+  },
+  "footer": {
+    "company": "Cynophel Tanzania Travel & Tour Company",
+    "location": "Dar es Salaam, Tanzania",
+    "rights": "All rights reserved.",
+    "mission": "One calm platform for Tanzania's tours, transport, stays, and experiences — built for travellers and hosts alike.",
+    "explore": "Explore"
+  },
+  "common": {
+    "loading": "Loading…",
+    "noResults": "No items found.",
+    "notFound": "This item could not be found.",
+    "featured": "Featured",
+    "viewAll": "View all",
+    "explore": "Explore"
+  },
+  "content": {
+    "date": "Date",
+    "venue": "Venue",
+    "location": "Location",
+    "category": "Category",
+    "duration": "Duration",
+    "meetingPoint": "Meeting point",
+    "groupSize": "Group size",
+    "guideLanguages": "Guide languages",
+    "inclusions": "What's included",
+    "exclusions": "Not included",
+    "destination": "Destination",
+    "difficulty": "Difficulty",
+    "bestSeason": "Best season",
+    "days": "days",
+    "city": "City",
+    "roomTypes": "Room types",
+    "amenities": "Amenities",
+    "packageType": "Package type",
+    "officialTickets": "Official tickets",
+    "bookingNote": "Online booking and payment arrive in Phase 2. Take your time exploring today."
+  },
+  "flights": {
+    "phaseNote": "Live flight search via Amadeus/Duffel is coming soon. These are routes Cynophel will support."
+  },
+  "auth": {
+    "signInTitle": "Welcome back",
+    "signInSubtitle": "Sign in as a traveller or host.",
+    "chooseAccountTitle": "How will you use Cynophel?",
+    "chooseAccountSubtitle": "Pick the account that fits you — travellers explore and book; hosts manage stays and experiences.",
+    "travelerCardTitle": "I'm a traveller",
+    "travelerCardBody": "Browse tours, safaris, stays, and plan your Tanzania trip.",
+    "hostCardTitle": "I'm a host",
+    "hostCardBody": "List properties, manage availability, and welcome guests.",
+    "travelerSignUp": "Traveller sign up",
+    "hostSignUp": "Host sign up",
+    "travelerSignUpTitle": "Create traveller account",
+    "travelerSignUpSubtitle": "Save trips, manage your profile, and get ready to book.",
+    "hostSignUpTitle": "Create host account",
+    "hostSignUpSubtitle": "Join as a property or experience partner.",
+    "travelerAccountTitle": "Traveller dashboard",
+    "travelerAccountSubtitle": "Your profile and upcoming trips.",
+    "hostAccountTitle": "Host dashboard",
+    "hostAccountSubtitle": "Manage your hosting profile and listings.",
+    "hostBadge": "Host account",
+    "hostWelcome": "Your partner dashboard will grow as we launch booking tools.",
+    "profile": "Profile",
+    "email": "Email address",
+    "password": "Password",
+    "fullName": "Full name",
+    "phone": "Phone number",
+    "continueGoogle": "Continue with Google",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signUpSuccess": "Account created! Check your email to confirm.",
+    "signedInAs": "Signed in as",
+    "saveProfile": "Save profile",
+    "profileSaved": "Profile updated successfully.",
+    "bookingsNote": "Your bookings will appear here once Phase 2 launches.",
+    "travelerTrips": "Upcoming trips",
+    "savedTrips": "Saved for later",
+    "savedTripsNote": "Save experiences and stays to your wishlist — coming soon.",
+    "cynocashBalance": "Cynocash balance",
+    "cynocashNote": "Earn Cynocash when you complete bookings and leave reviews.",
+    "cynocashLink": "Learn about Cynocash",
+    "host": {
+      "listings": "Your listings",
+      "listingsNote": "Add and edit properties — coming in the next release.",
+      "calendar": "Availability",
+      "calendarNote": "Block dates and manage bookings — coming soon.",
+      "earnings": "Earnings",
+      "earningsNote": "Track payouts after bookings go live.",
+      "browseStays": "Browse example stays"
+    }
+  },
+  "setup": {
+    "banner": "Demo mode: built-in content is showing. Connect Supabase for live accounts and CMS.",
+    "authRequired": "Connect Supabase (see README) to enable accounts."
+  },
+  "language": {
+    "en": "English",
+    "sw": "Kiswahili"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "brand": {
+    "name": "Cynophel",
+    "tagline": "Jukwaa la safari la Tanzania"
+  },
+  "nav": {
+    "groups": {
+      "experiences": "Ziara na Uzoefu",
+      "transport": "Usafiri",
+      "stays": "Malazi",
+      "explore": "Zaidi ya Kugundua"
+    },
+    "tours": "Ziara za jiji",
+    "safaris": "Safari",
+    "events": "Matukio na utamaduni",
+    "flights": "Ndege",
+    "bnb": "B&B na nyumba za wageni",
+    "hotels": "Hoteli",
+    "packages": "Vifurushi vya likizo",
+    "popularPicks": "Chaguo maarufu",
+    "restaurants": "Migahawa",
+    "navigate": "Kusafiri Tanzania",
+    "cynocash": "Cynocash",
+    "signIn": "Ingia",
+    "signUp": "Fungua akaunti",
+    "signOut": "Toka",
+    "account": "Akaunti yangu"
+  },
+  "home": {
+    "heroTitle": "Tanzania inakaribia zaidi wakati kila kitu kiko mahali pamoja",
+    "heroSubtitle": "Gundua ziara, safari, malazi, na usafiri bila msongo. Vinjari kwa utulivu — tutashughulikia uhifadhi unapokuwa tayari.",
+    "ctaExplore": "Anza kugundua",
+    "ctaStays": "Tafuta malazi",
+    "categoriesTitle": "Panga safari yako kwa hatua tatu",
+    "categoriesSubtitle": "Uzoefu, usafiri, na malazi — kama wasafiri wanavyofikiri.",
+    "featuredEvents": "Inayokuja hivi karibuni",
+    "featuredEventsSubtitle": "Tamasha, tamasha za muziki, na utamaduni Tanzania.",
+    "pill1": " Rahisi kuvinjari",
+    "pill2": "Kiingereza na Kiswahili",
+    "pill3": "Wasafiri na wenyeji"
+  },
+  "hubs": {
+    "experiences": {
+      "title": "Ziara na Uzoefu",
+      "subtitle": "Matembezi ya jiji, safari za wanyama, na matukio — kwa wasafiri wenye shauku."
+    },
+    "transport": {
+      "title": "Usafiri",
+      "subtitle": "Ndege na miunganisho ndani na nje ya Tanzania.",
+      "routesTitle": "Njia maarufu",
+      "routesSubtitle": "Njia tunazoiandaa kwa utafutaji wa moja kwa moja."
+    },
+    "stays": {
+      "title": "Malazi",
+      "subtitle": "B&B, nyumba za wageni, na hoteli kutoka pwani hadi porini.",
+      "featuredTitle": "Malazi yaliyochaguliwa",
+      "featuredSubtitle": "Mali za starehe Mafia, Lindi, Nyamba, na Dar.",
+      "hotelsSubtitle": "Hoteli za washirika Tanzania.",
+      "hotelsComing": "Hoteli zinakuja hivi karibuni",
+      "hotelsComingBody": "Tunaongeza hoteli za washirika. Vinjari B&B na nyumba za wageni kwa sasa."
+    },
+    "explore": {
+      "title": "Zaidi ya Kugundua",
+      "subtitle": "Vifurushi, vitu vizuri, na mawazo ya safari.",
+      "teaserTitle": "Vifurushi na vitu vizuri",
+      "teaserBody": "Likizo za arusi, safari za familia, na mengine — pamoja na matukio na safari.",
+      "cta": "Ona kinachosubiri",
+      "discoverTitle": "Tembea zaidi kidogo",
+      "discoverSubtitle": "Njia za ziada katika utamaduni na wanyama wa Tanzania."
+    }
+  },
+  "features": {
+    "events": {
+      "title": "Matukio ya moja kwa moja",
+      "description": "Tamasha, tamasha za muziki, na mikutano — kwa watalii."
+    },
+    "tours": {
+      "title": "Ziara za jiji na siku moja",
+      "description": "Kutoka Old Boma hadi ratiba za siku nyingi."
+    },
+    "safaris": {
+      "title": "Uzoefu wa safari",
+      "description": "Serengeti, Kilimanjaro, Manyara, na safari Mafia."
+    },
+    "bnb": {
+      "title": "Malazi B&B",
+      "description": "Mali Mafia, Nyamba, Lindi, na Dar."
+    },
+    "packages": {
+      "title": "Vifurushi vya likizo",
+      "description": "Arusi, familia, kampuni, na maalum."
+    },
+    "flights": {
+      "title": "Njia za ndege",
+      "description": "Njia maarufu ndani na nje ya Tanzania."
+    }
+  },
+  "footer": {
+    "company": "Cynophel Tanzania Travel & Tour Company",
+    "location": "Dar es Salaam, Tanzania",
+    "rights": "Haki zote zimehifadhiwa.",
+    "mission": "Jukwaa moja la utulivu kwa ziara, usafiri, malazi, na uzoefu Tanzania — kwa wasafiri na wenyeji.",
+    "explore": "Gundua"
+  },
+  "common": {
+    "loading": "Inapakia…",
+    "noResults": "Hakuna matokeo.",
+    "notFound": "Kipengele hakikupatikana.",
+    "featured": "Maalum",
+    "viewAll": "Ona yote",
+    "explore": "Gundua"
+  },
+  "content": {
+    "date": "Tarehe",
+    "venue": "Ukumbi",
+    "location": "Mahali",
+    "category": "Aina",
+    "duration": "Muda",
+    "meetingPoint": "Mahali pa kukutana",
+    "groupSize": "Ukubwa wa kikundi",
+    "guideLanguages": "Lugha za miongozi",
+    "inclusions": "Kinachojumuishwa",
+    "exclusions": "Hakijumuishwi",
+    "destination": "Marudio",
+    "difficulty": "Ugumu",
+    "bestSeason": "Msimu bora",
+    "days": "siku",
+    "city": "Jiji",
+    "roomTypes": "Aina za vyumba",
+    "amenities": "Vifaa",
+    "packageType": "Aina ya kifurushi",
+    "officialTickets": "Tiketi rasmi",
+    "bookingNote": "Uhifadhi na malipo mtandaoni yatakuja Hatua ya 2. Chukua muda kuvinjari leo."
+  },
+  "flights": {
+    "phaseNote": "Utafutaji wa ndege wa moja kwa moja unakuja hivi karibuni. Hizi ni njia Cynophel itaunga mkono."
+  },
+  "auth": {
+    "signInTitle": "Karibu tena",
+    "signInSubtitle": "Ingia kama msafiri au mwenyeji.",
+    "chooseAccountTitle": "Utatumia Cynophel vipi?",
+    "chooseAccountSubtitle": "Chagua akaunti — wasafiri hugundua na kuweka nafasi; wenyeji husimamia malazi.",
+    "travelerCardTitle": "Mimi ni msafiri",
+    "travelerCardBody": "Vinjari ziara, safari, malazi, na panga safari yako.",
+    "hostCardTitle": "Mimi ni mwenyeji",
+    "hostCardBody": "Orodhesha mali, simamia upatikanaji, na karibisha wageni.",
+    "travelerSignUp": "Jisajili kama msafiri",
+    "hostSignUp": "Jisajili kama mwenyeji",
+    "travelerSignUpTitle": "Fungua akaunti ya msafiri",
+    "travelerSignUpSubtitle": "Hifadhi safari na simamia wasifu wako.",
+    "hostSignUpTitle": "Fungua akaunti ya mwenyeji",
+    "hostSignUpSubtitle": "Jiunge kama mshirika wa mali au uzoefu.",
+    "travelerAccountTitle": "Dashibodi ya msafiri",
+    "travelerAccountSubtitle": "Wasifu wako na safari zijazo.",
+    "hostAccountTitle": "Dashibodi ya mwenyeji",
+    "hostAccountSubtitle": "Simamia wasifu wako wa uongozi.",
+    "hostBadge": "Akaunti ya mwenyeji",
+    "hostWelcome": "Dashibodi yako itakua tunapozindua zana za uhifadhi.",
+    "profile": "Wasifu",
+    "email": "Barua pepe",
+    "password": "Nenosiri",
+    "fullName": "Jina kamili",
+    "phone": "Nambari ya simu",
+    "continueGoogle": "Endelea na Google",
+    "noAccount": "Huna akaunti?",
+    "hasAccount": "Tayari una akaunti?",
+    "signUpSuccess": "Akaunti imeundwa! Angalia barua pepe yako.",
+    "signedInAs": "Umeingia kama",
+    "saveProfile": "Hifadhi wasifu",
+    "profileSaved": "Wasifu umesasishwa.",
+    "bookingsNote": "Uhifadhi wako utaonekana hapa Hatua ya 2.",
+    "travelerTrips": "Safari zijazo",
+    "savedTrips": "Zimehifadhiwa",
+    "savedTripsNote": "Hifadhi uzoefu na malazi — inakuja hivi karibuni.",
+    "host": {
+      "listings": "Orodha zako",
+      "listingsNote": "Ongeza na hariri mali — inakuja.",
+      "calendar": "Upatikanaji",
+      "calendarNote": "Zuia tarehe na simamia uhifadhi — inakuja.",
+      "earnings": "Mapato",
+      "earningsNote": "Fuatilia malipo baada ya uhifadhi.",
+      "browseStays": "Vinjari malazi ya mfano"
+    }
+  },
+  "search": {
+    "label": "Tafuta Cynophel",
+    "placeholder": "Tafuta eSIM, migahawa, safari, Cynocash…"
+  },
+  "feedback": {
+    "title": "Ilikusaidia?",
+    "subtitle": "Maoni yako yanatusaidia kuboresha mwongozo.",
+    "yes": "Ndio",
+    "no": "Hapana",
+    "thanksYes": "Asante!",
+    "thanksNo": "Asante — tutaboresha.",
+    "anonymous": "Majibu ni ya faragha"
+  },
+  "guide": {
+    "toc": "Kwenye ukurasa",
+    "readingProgress": "Maendeleo ya kusoma"
+  },
+  "restaurants": {
+    "title": "Migahawa",
+    "subtitle": "Gundua, weka nafasi ya chakula cha mchana, na agiza chakula.",
+    "phaseNote": "Uhifadhi na kuagiza mtandaoni unakuja hivi karibuni.",
+    "reserve": "Weka nafasi",
+    "orderOnline": "Agiza mtandaoni",
+    "hostNote": "Washirika wa migahawa —"
+  },
+  "popularPicks": {
+    "title": "Chaguo maarufu",
+    "subtitle": "Mchanganyiko wasafiri wanachagua mara kwa mara."
+  },
+  "cynocash": {
+    "title": "Cynocash",
+    "subtitle": "Pata zawadi ukikamilisha safari.",
+    "docTitle": "Jinsi Cynocash inavyofanya kazi",
+    "docSubtitle": "Mpango wa zawadi wa Cynophel.",
+    "ctaTitle": "Anza kupata leo",
+    "ctaBody": "Kamilisha uhifadhi na acha maoni.",
+    "ctaButton": "Gundua uzoefu",
+    "earnList": [
+      "Kamilisha shughuli — pata asilimia katika Cynocash.",
+      "Weka nafasi ya ndege, migahawa, au malazi.",
+      "Acha maoni — hadi 50 Cynocash."
+    ],
+    "sections": {
+      "what": { "title": "Cynocash ni nini?", "body": "100 Cynocash = 1 USD. Pata pointi ukikamilisha uhifadhi." },
+      "earn": { "title": "Jinsi ya kupata", "body": "Uhifadhi ukikamilika unarudisha Cynocash." },
+      "use": { "title": "Jinsi ya kutumia", "body": "Tumia angalau 10 Cynocash wakati wa malipo." },
+      "rate": { "title": "Kiwango", "body": "100 Cynocash = 1 USD kwa wakati wa matumizi." }
+    }
+  },
+  "setup": {
+    "banner": "Hali ya onyesho: maudhui ya ndani yanaonyeshwa. Unganisha Supabase kwa akaunti za moja kwa moja.",
+    "authRequired": "Unganisha Supabase (angalia README) kuwezesha akaunti."
+  },
+  "language": {
+    "en": "English",
+    "sw": "Kiswahili"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cynophel-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Cynophel Tanzania Travel Platform — monorepo",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "install:all": "npm --prefix frontend install && npm --prefix backend install"
+  }
+}

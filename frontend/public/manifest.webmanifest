@@ -1,0 +1,21 @@
+{
+  "name": "Cynophel — Tanzania Travel",
+  "short_name": "Cynophel",
+  "description": "Tanzania's all-in-one travel platform — tours, stays, safaris, and flights.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09134e",
+  "theme_color": "#09134e",
+  "orientation": "portrait-primary",
+  "lang": "en-TZ",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle"],
+  "screenshots": []
+}

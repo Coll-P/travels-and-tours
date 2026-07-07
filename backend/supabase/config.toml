@@ -1,0 +1,9 @@
+# Cynophel Supabase — remote migrations only (no local Docker stack required for db push)
+
+project_id = "lbrwailcgjovvhztzztm"
+
+[db]
+major_version = 15
+
+[db.migrations]
+enabled = true
